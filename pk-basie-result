@@ -1,208 +1,95 @@
-<!-- <script>
-    window.location.href = "";
-    </script> -->
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <title>FG RESULTS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f9f9f9;
+        }
 
-    <!DOCTYPE html>
+        .container {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 400px;
+        }
 
-    <html lang="en">
+        .logo {
+            margin-bottom: 20px;
+        }
 
-    <head>
+        .logo img {
+            width: 100px;
+        }
 
-      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-      <meta http-equiv="X-UA-Compatible" content="IE=edge">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        h1 {
+            font-size: 1.2em;
+            color: #333;
+        }
 
-      <link rel="icon" href="assets/images/favicon.png" type="image/x-icon">
-      <link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
-      <title>Results | Annual Examinations</title>
-      <!-- Google font-->
-      <link href="https://fonts.googleapis.com/css?family=Rubik:400,400i,500,500i,700,700i&amp;display=swap" rel="stylesheet">
-      <link href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i,900&amp;display=swap" rel="stylesheet">
-      <link rel="stylesheet" type="text/css" href="../assets/css/font-awesome.css">
-      <!-- ico-font-->
-      <link rel="stylesheet" type="text/css" href="../assets/css/vendors/icofont.css">
-      <!-- Themify icon-->
-      <link rel="stylesheet" type="text/css" href="../assets/css/vendors/themify.css">
-      <!-- Flag icon-->
-      <link rel="stylesheet" type="text/css" href="../assets/css/vendors/flag-icon.css">
-      <!-- Feather icon-->
-      <link rel="stylesheet" type="text/css" href="../assets/css/vendors/feather-icon.css">
-      <!-- Plugins css start-->
-      <!-- Plugins css Ends-->
-      <!-- Bootstrap css-->
-      <link rel="stylesheet" type="text/css" href="../assets/css/vendors/bootstrap.css">
-      <!-- App css-->
-      <link rel="stylesheet" type="text/css" href="../assets/css/style.css">
-      <link id="color" rel="stylesheet" href="../assets/css/color-1.css" media="screen">
-      <!-- Responsive css-->
-      <link rel="stylesheet" type="text/css" href="../assets/css/responsive.css">
-    </head>
+        .form-group {
+            margin-bottom: 15px;
+        }
 
-    <body>
+        .form-group select,
+        .form-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
 
+        .btn {
+            background-color: #6a1b9a;
+            color: #fff;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1em;
+            width: 100%;
+        }
 
-
-      <!-- login page start-->
-      <div class="container-fluid p-0">
-        <div class="row m-0">
-          <div class="col-12 p-0">
-            <div class="login-card">
-              <div>
-                <div class="">
-                  <a class="logo text-start text-center" href="">
-                    <img class="img-fluid for-light" src="../assets/FBISE_Islamabad_(logo)1.png" alt="looginpage" width="350">
-                    <img class="img-fluid for-dark" src="../assets/FBISE_Islamabad_(logo)1.png" alt="looginpage" width="350">
-                  </a>
-                </div>
-
-
-
-                <div class="login-main">
-
-                  <!-- <center>
-                <h4>HSSC (INTER TECH) 1st ANNUAL EXAMINATIONS 2025</h4>
-                <h6>Result Announcement</h6>
-                <p>The results will be declared on:</p>
-                <p class="date-time">August 29, 2025 at 02:30 PM</p>
-                <div class="countdown">
-                  <p>Time left until results:</p>
-                  <h3 id="timer" style="color: blue;"></h3>
-                  <h3 id="timer" style="color: white;"><a href="https://result.fbise.edu.pk/"><u>Search here</u></a></h3>
-                </div>
-              </center>
-              <hr> -->
-                  <!-- <center>
-                <h5>RESULT OF HSSC (INTER TECH, MEDICAL TECHNOLOGIES AND IUSAM ) 1st ANNUAL EXAMINATIONS 2025</h5>
-                <h4  style="color: blue;""><u>Search here</u></a></h4>
-
-              </center> -->
-                  <br>
-                  <hr>
-                  <center>
-                    <h4>Results of Annual Examinations 2024/2025</h4>
-                  </center><br>
-                  <form method="get" action="../result/result.php" class="theme-form">
-                    <div class="form-group">
-                                              <div class="label label-danger p-4">Result not fount!</div>
-                                            <label class="col-form-label pt-0"></label>
-                      <select class="form-control" name="class" id="" onchange="handleRedirect(this)">
-                          <option value="">--Select an option--</option>
-                          <option value="DIPLOMA">DIPLOMA 1st Annual (2025) </option>
-                            <option value="HSSC-I-TECH">HSSC-I (INTER-TECH) <sup>New</sup></option>
-                        <option value="HSSC-II-TECH">HSSC-II (INTER-TECH) <sup>New</sup> </option>
-                        <option value="HSSC-URDU">Urdu International (HONGKONG) 2025 <sup>New</sup></option>
-                        <option value="HSSC-I">HSSC-I (2025) <sup>New</sup></option>
-                        <option value="HSSC-II">HSSC-II (2025) <sup>New</sup></option>
-                        <option value="SSC-I">SSC-I (2025) </option>
-                        <option value="SSC-II">SSC-II (2025) </option>
-                        <option value="SSC-I-TECH">SSC-I (MATRIC-TECH) 2025</option>
-                        <option value="SSC-II-TECH">SSC-II (MATRIC-TECH) 2025</option>
-                        <option value="HSSC-I-2nd">HSSC-I 2nd Annual (2024)</option>
-                        <option value="HSSC-II-2nd">HSSC-II 2nd Annual (2024)</option>
-                        <option value="HSSC-I-TECH-2nd">HSSC-I (INTER-TECH) 2nd Annual (2024)</option>
-                        <option value="HSSC-II-TECH-2nd">HSSC-II (INTER-TECH) 2nd Annual (2024) </option>
-                        <option value="SSC-I-2nd">SSC-I 2nd Annual (2024)</option>
-                        <option value="SSC-II-2nd">SSC-II 2nd Annual (2024)</option>
-                        <option value="SSC-I-TECH-2nd">SSC-I (MATRIC-TECH) 2nd Annual</option>
-                        <option value="SSC-II-TECH-2nd">SSC-II (MATRIC-TECH) 2nd Annual</option>
-        
-
-
-
-
-                      </select>
-                    </div>
-                    <div class="form-group">
-                      <label class="col-form-label pt-0">Roll No#</label>
-                      <div class="row g-2">
-                        <div class="col-12">
-                          <input name="rollNo" class="form-control" min="7" max="7" type="text" placeholder="1234444">
-                        </div>
-                      </div>
-                    </div>
-                    <div class="form-group">
-                      <label class="col-form-label pt-0">Student Name</label>
-                      <div class="row g-2">
-                        <div class="col-12">
-                          <input name="name" class="form-control" type="text" placeholder="Student Name">
-                        </div>
-                      </div>
-                    </div>
-                    <!--h6 class="text-muted mt-4 or">Search by Regd</h6>
-                  <div class="form-group">
-                    <label class="col-form-label">Registration No <span class="text-success">(Optional)</span></label>
-                    <input name="reg_no" class="form-control" type="text" placeholder="0123546789">
-                  </div-->
-                    <div class="form-group mb-0 mt-5">
-                      <button class="btn btn-primary btn-lg w-100" type="submit">Search Result</button>
-                    </div>
-                  </form>
-                </div>
-              </div>
-            </div>
-          </div>
+        .btn:hover {
+            background-color: #4a148c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <img src="fg-logo.png" alt="FG Logo">
         </div>
-        <script>
-          function countdown() {
-            const resultDate = new Date("September 29, 2025 14:30:00").getTime();
-            const now = new Date().getTime();
-            const distance = resultDate - now;
-
-            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-            document.getElementById("timer").innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
-
-            if (distance < 0) {
-              document.getElementById("timer").innerHTML = "The results have been declared!";
-            }
-          }
-
-          setInterval(countdown, 1000);
-        </script>
-        <script>
-          function handleRedirect(select) {
-            if (select.value === "DIPLOMA") {
-              window.location.href = "https://tech.fbise.edu.pk/result/mark_sheet/single/search"; // Replace with your desired URL
-            }
-            // else if(select.value === "HSSC-I-2nd" || select.value === "HSSC-II-2nd"){
-            //   window.location.href = ""; // Replace with your desired URL
-
-            // }
-          }
-        </script>
-        <!-- latest jquery-->
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-        <!-- Bootstrap js-->
-        <script src="../assets/js/bootstrap/bootstrap.bundle.min.js"></script>
-        <!-- feather icon js-->
-        <script src="../assets/js/icons/feather-icon/feather.min.js"></script>
-        <script src="../assets/js/icons/feather-icon/feather-icon.js"></script>
-        <!-- scrollbar js-->
-        <!-- Sidebar jquery-->
-        <script src="../assets/js/config.js"></script>
-        <!-- Plugins JS start-->
-        <!-- Plugins JS Ends-->
-        <!-- Theme js-->
-        <script src="../assets/js/script.js"></script>
-        <!-- login js-->
-        <!-- Plugin used-->
-      </div>
-    </body>
-    <script>
-      function checkPasswordMatch() {
-        var password = $("#txtNewPassword").val();
-        var confirmPassword = $("#txtConfirmPassword").val();
-        if (password != confirmPassword)
-          $("#CheckPasswordMatch").html("<h5 class='text-danger mt-2'>Please type confirm password!</h5>");
-        else
-          $("#CheckPasswordMatch").html("<h5 class='text-success'>Passwords match.</h5>");
-      }
-      $(document).ready(function() {
-        $("#txtConfirmPassword").keyup(checkPasswordMatch);
-      });
-    </script>
-
-    </html>
+        <h1>FG POSTGRADUATE COLLEGE FOR WOMENS KASHMIR ROAD RAWALPINDI</h1>
+        <h2>Results of Mid-Term Examinations 2025/2026</h2>
+        <form>
+            <div class="form-group">
+                <select>
+                    <option>--Select an option--</option>
+                    <option>AE</option>
+                    <option>CE</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="rollno">Roll No#</label>
+                <input type="text" id="rollno" placeholder="1234444">
+            </div>
+            <div class="form-group">
+                <label for="name">Student Name</label>
+                <input type="text" id="name" placeholder="Student Name">
+            </div>
+            <button type="submit" class="btn">Search Result</button>
+        </form>
+    </div>
+</body>
+</html>
